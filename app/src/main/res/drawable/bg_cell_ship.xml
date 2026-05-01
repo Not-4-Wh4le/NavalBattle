@@ -1,0 +1,19 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Корпус корабля -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E0E0E0"/>
+            <stroke android:width="2dp" android:color="#757575"/>
+            <corners android:radius="2dp"/>
+        </shape>
+    </item>
+
+    <!-- Рубка (маленький квадрат вверху) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#757575"/>
+            <size android:width="20dp" android:height="20dp"/>
+            <corners android:radius="2dp"/>
+        </shape>
+    </item>
+</layer-list>
